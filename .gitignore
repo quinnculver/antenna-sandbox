@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.out
+*.nec
+*.png
+# Non-essential exploratory scripts
+two_freq_check*.py
+rl_sweep*.py
+yagi2_tune_lr_spacing.py
